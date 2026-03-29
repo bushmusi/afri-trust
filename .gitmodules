@@ -1,0 +1,6 @@
+[submodule "afri-trust-backend"]
+	path = afri-trust-backend
+	url = https://github.com/Hackilion/afri-trust-backend.git
+[submodule "afri-trust-frontend"]
+	path = afri-trust-frontend
+	url = https://github.com/Hackilion/afri-trust-frontend.git
